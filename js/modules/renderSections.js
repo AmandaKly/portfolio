@@ -37,14 +37,6 @@ export function renderPortfolioSections(data) {
     skillsList.append(createElement("li", "", skill)),
   );
 
-  // Exibe idioma e nível correspondente.
-  const languagesList = document.querySelector("#languages-list");
-  data.languages.forEach((language) => {
-    const item = createElement("li");
-    item.innerHTML = `${language.name}<span>${language.level}</span>`;
-    languagesList.append(item);
-  });
-
   // Monta os cards de projetos com tecnologias e link externo.
   const projectsList = document.querySelector("#projects-list");
   data.projects.forEach((project, index) => {
