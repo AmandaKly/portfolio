@@ -60,11 +60,7 @@ export const portfolioData = {
     "Comunicação assertiva",
     "Trabalho em equipe",
   ],
-  // Idiomas e níveis apresentados no painel lateral.
-  languages: [
-    { name: "Português", level: "Nativo" },
-    { name: "Inglês", level: "Intermediário" },
-  ],
+
   // Projetos que alimentam os cards da seção "Projetos selecionados".
   projects: [
     {
